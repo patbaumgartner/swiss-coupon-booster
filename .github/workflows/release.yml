@@ -20,7 +20,7 @@ permissions:
 
 env:
   JAVA_VERSION: "25"
-  PYTHON_VERSION: "3.14"
+  PYTHON_VERSION: "3.15"
   MAVEN_OPTS: "-Xmx2048m -XX:+UseG1GC"
   # Native images target the NAS CPU baseline (Intel J3455 supports x86-64-v2).
   # Configured in pom.xml (BP_NATIVE_IMAGE_BUILD_ARGUMENTS=-march=x86-64-v2).

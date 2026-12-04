@@ -8,7 +8,7 @@
 # is the single source of truth for the browser version. Do not switch to a
 # versioned Playwright base image — that would reintroduce a second pin that
 # Dependabot cannot keep in sync.
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 LABEL org.opencontainers.image.title="coupon-booster-patchright" \
       org.opencontainers.image.description="Patchright stealth login sidecar for Swiss Coupon Booster" \
